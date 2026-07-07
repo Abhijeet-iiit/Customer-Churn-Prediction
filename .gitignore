@@ -1,0 +1,11 @@
+.venv/
+
+#Python cache
+__pycache__/
+*.py[cod]
+
+#jupyter
+.ipynb_checkpoints/
+
+#vs code
+.vscode/
